@@ -1,0 +1,12 @@
+# AutoCAD Integration
+pyautocad==0.2.8
+
+# Data handling
+numpy==1.24.3
+pandas==2.0.3
+
+# Configuration
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0

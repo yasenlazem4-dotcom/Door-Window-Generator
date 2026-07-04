@@ -1,0 +1,41 @@
+{
+  "doors": {
+    "single": {
+      "name": "باب مفرد",
+      "default_width": 100,
+      "default_height": 200,
+      "thickness": 5
+    },
+    "double": {
+      "name": "باب مزدوج",
+      "default_width": 200,
+      "default_height": 200,
+      "thickness": 5
+    },
+    "sliding": {
+      "name": "باب منزلق",
+      "default_width": 150,
+      "default_height": 200,
+      "thickness": 3
+    }
+  },
+  "windows": {
+    "single": {
+      "name": "شباك مفرد",
+      "default_width": 120,
+      "default_height": 100,
+      "thickness": 3
+    },
+    "double": {
+      "name": "شباك مزدوج",
+      "default_width": 200,
+      "default_height": 100,
+      "thickness": 3
+    },
+    "circular": {
+      "name": "شباك دائري",
+      "default_radius": 50,
+      "thickness": 3
+    }
+  }
+}
